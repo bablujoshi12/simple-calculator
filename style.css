@@ -1,0 +1,101 @@
+body {
+  background: #1e1e1e;
+  color: white;
+  font-family: "Poppins", sans-serif;
+}
+
+h1 {
+  margin: 30px 0;
+}
+
+.container {
+  background: #2d2d2d;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.5);
+}
+
+.input {
+  width: 315px;
+  height: 65px;
+  font-size: 28px;
+  text-align: right;
+  padding: 0 15px;
+  border: none;
+  border-radius: 12px;
+  background: #444;
+  color: white;
+  outline: none;
+}
+
+.row {
+  margin: 8px 0;
+}
+
+.button {
+  width: 70px;
+  height: 70px;
+  border: none;
+  border-radius: 12px;
+  margin: 5px;
+  font-size: 22px;
+  font-weight: 600;
+  cursor: pointer;
+  background: #4a4a4a;
+  color: white;
+  transition: all 0.2s ease;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  background: #5c5c5c;
+}
+
+.button:active {
+  transform: scale(0.95);
+}
+
+/* Operators */
+.operator {
+  background: #ff9500;
+}
+
+.operator:hover {
+  background: #ffad33;
+}
+
+/* Equal */
+.equal {
+  background: #28a745;
+}
+
+.equal:hover {
+  background: #34c759;
+}
+
+/* AC */
+.clear {
+  background: #dc3545;
+}
+
+.clear:hover {
+  background: #e74c5c;
+}
+
+/* DEL */
+.delete {
+  background: #6c757d;
+}
+
+.delete:hover {
+  background: #808891;
+}
+
+/* ANS */
+.answer {
+  background: #0d6efd;
+}
+
+.answer:hover {
+  background: #3d8bfd;
+}
